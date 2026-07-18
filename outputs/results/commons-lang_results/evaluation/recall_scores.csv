@@ -1,0 +1,41 @@
+algorithm,k_pct,recall_pct
+Adaptive DSTP,10,46.12
+Adaptive DSTP,20,66.97
+Adaptive DSTP,30,75.15
+Adaptive DSTP,40,85.64
+Adaptive DSTP,50,89.83
+Adaptive DSTP,60,93.09
+Adaptive DSTP,70,95.8
+Adaptive DSTP,80,97.17
+Adaptive DSTP,90,98.09
+Adaptive DSTP,100,99.27
+Static DSTP,10,42.51
+Static DSTP,20,56.88
+Static DSTP,30,68.21
+Static DSTP,40,80.99
+Static DSTP,50,87.3
+Static DSTP,60,91.28
+Static DSTP,70,95.88
+Static DSTP,80,97.17
+Static DSTP,90,98.09
+Static DSTP,100,99.27
+Total Coverage TCP,10,36.35
+Total Coverage TCP,20,46.47
+Total Coverage TCP,30,59.64
+Total Coverage TCP,40,74.78
+Total Coverage TCP,50,83.2
+Total Coverage TCP,60,92.7
+Total Coverage TCP,70,95.53
+Total Coverage TCP,80,96.81
+Total Coverage TCP,90,98.4
+Total Coverage TCP,100,99.27
+Random Ordering,10,8.4
+Random Ordering,20,21.31
+Random Ordering,30,29.51
+Random Ordering,40,43.42
+Random Ordering,50,51.35
+Random Ordering,60,56.58
+Random Ordering,70,61.72
+Random Ordering,80,70.96
+Random Ordering,90,89.91
+Random Ordering,100,99.27

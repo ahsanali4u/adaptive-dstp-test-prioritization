@@ -1,0 +1,5 @@
+algorithm,APFD,APFD_pct
+Adaptive DSTP,0.6734,67.34
+Static DSTP,0.6693,66.93
+Total Coverage TCP,0.6353,63.53
+Random Ordering,0.464,46.4
