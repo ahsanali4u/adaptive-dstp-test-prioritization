@@ -63,7 +63,7 @@ rank,test
 62,org.apache.commons.lang3.time.DurationFormatUtilsTest
 63,org.apache.commons.lang3.CharUtilsTest
 64,org.apache.commons.lang3.util.FluentBitSetTest
-65,org.apache.commons.lang3.exception.ContextedExceptionTest
+65,org.apache.commons.lang3.exception.ContextedRuntimeExceptionTest
 66,org.apache.commons.lang3.mutable.MutableIntTest
 67,org.apache.commons.lang3.concurrent.BasicThreadFactoryTest
 68,org.apache.commons.lang3.StringUtilsValueOfTest
@@ -86,7 +86,7 @@ rank,test
 85,org.apache.commons.lang3.time.GmtTimeZoneTest
 86,org.apache.commons.lang3.builder.EqualsBuilderTest
 87,org.apache.commons.lang3.builder.DiffResultTest
-88,org.apache.commons.lang3.exception.ContextedRuntimeExceptionTest
+88,org.apache.commons.lang3.exception.ContextedExceptionTest
 89,org.apache.commons.lang3.JavaVersionTest
 90,org.apache.commons.lang3.concurrent.UncheckedFutureTest
 91,org.apache.commons.lang3.concurrent.LazyInitializerSupplierTest

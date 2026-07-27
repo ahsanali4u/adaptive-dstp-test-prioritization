@@ -240,7 +240,7 @@ rank,test
 239,org.apache.commons.math3.geometry.euclidean.twod.SubLineTest
 240,org.apache.commons.math3.ode.FieldExpandableODETest
 241,org.apache.commons.math3.ode.nonstiff.MidpointIntegratorTest
-242,org.apache.commons.math3.ode.nonstiff.EulerStepInterpolatorTest
+242,org.apache.commons.math3.ode.nonstiff.EulerIntegratorTest
 243,org.apache.commons.math3.ml.neuralnet.oned.NeuronStringTest
 244,org.apache.commons.math3.exception.NonMonotonicSequenceExceptionTest
 245,org.apache.commons.math3.util.CombinatoricsUtilsTest
@@ -435,7 +435,7 @@ rank,test
 434,org.apache.commons.math3.ode.nonstiff.DormandPrince853FieldStepInterpolatorTest
 435,org.apache.commons.math3.ode.nonstiff.DormandPrince853IntegratorTest
 436,org.apache.commons.math3.ode.nonstiff.EulerFieldStepInterpolatorTest
-437,org.apache.commons.math3.ode.nonstiff.EulerIntegratorTest
+437,org.apache.commons.math3.ode.nonstiff.EulerStepInterpolatorTest
 438,org.apache.commons.math3.ode.nonstiff.GillFieldStepInterpolatorTest
 439,org.apache.commons.math3.ode.nonstiff.GillStepInterpolatorTest
 440,org.apache.commons.math3.ode.nonstiff.HighamHall54FieldStepInterpolatorTest
